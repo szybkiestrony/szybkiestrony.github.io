@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barber Ostrze demo</title>
+<meta name="claude:search" content="Demonstracyjna strona internetowa fikcyjnego zakładu barberskiego z cennikiem usług, godzinami otwarcia, formularzem rezerwacji i danymi kontaktowymi. Granatowo-czerwona kolorystyka z ilustracją fotela barberskiego i słupka barberskiego. Przykład strony-wizytówki dla lokalnej firmy, portfolio web designu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f4f0,#0d1424);--ink:light-dark(#121a2c,#eef0f4);--navy:#14213d;--navy2:#1d2f55;--red:#d62828;--soft:light-dark(#e9e5dd,#17223a);--mute:light-dark(#4d5568,#aab3c5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0 0 .5em}
+h2{font-size:clamp(32px,5vw,48px)}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.demo{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:var(--navy);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.logo i{width:10px;height:28px;border-radius:5px;background:repeating-linear-gradient(135deg,var(--red) 0 6px,#fff 6px 12px)}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;opacity:.85}nav ul a:hover{opacity:1}
+nav .btn{min-height:44px;padding:0 18px}
+@media(max-width:640px){nav ul{display:none}}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#top"><i></i>Barber Ostrze</a>
+<ul><li><a href="#uslugi">Usługi</a></li><li><a href="#o-nas">O nas</a></li><li><a href="#godziny">Godziny</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+<a class="btn" href="#rezerwacja">Umów wizytę</a>
+</div></nav>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding-top:clamp(32px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6.5vw,72px)}
+.hero p{font-size:18px;max-width:34em;color:#d6dbe6}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.ghost{background:transparent;border:2px solid #fff}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px}
+.facts b{display:block;font-size:28px}
+.facts span{font-size:14px;color:#b8c0d2}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:520px;margin:0 auto}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+<div>
+<h1>Klasyczne cięcie. Ostra broda. Zero czekania.</h1>
+<p>Barber w centrum miasta. Strzyżemy maszynką i nożyczkami, golimy brzytwą na gorący ręcznik. Umawiasz się online w minutę.</p>
+<div class="cta"><a class="btn" href="#rezerwacja">Zarezerwuj termin</a><a class="btn ghost" href="#uslugi">Zobacz cennik</a></div>
+<div class="facts"><div><b>3</b><span>fotele</span></div><div><b>7 dni</b><span>w tygodniu</span></div><div><b>od 50 zł</b><span>strzyżenie</span></div></div>
+</div>
+<svg viewBox="0 0 560 480" role="img" aria-label="Ilustracja: fotel barberski, lustro i słupek barberski">
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2f55"/><stop offset="1" stop-color="#14213d"/></linearGradient>
+<linearGradient id="mir" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a5288"/><stop offset="1" stop-color="#1f3360"/></linearGradient>
+<linearGradient id="leather" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b51f1f"/><stop offset="1" stop-color="#e03a3a"/></linearGradient>
+<linearGradient id="chrome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b93a3"/><stop offset=".5" stop-color="#eef0f4"/><stop offset="1" stop-color="#8b93a3"/></linearGradient>
+<pattern id="stripe" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)"><rect width="40" height="40" fill="#fff"/><rect width="14" height="40" fill="#d62828"/><rect x="20" width="8" height="40" fill="#2b4a8a"/></pattern>
+<clipPath id="pole"><rect x="472" y="96" width="44" height="220" rx="22"/></clipPath>
+</defs>
+<rect width="560" height="480" rx="24" fill="url(#wall)"/>
+<rect x="0" y="380" width="560" height="100" fill="#0e1830"/>
+<path d="M0 380h560" stroke="#2b3f6b" stroke-width="2"/>
+<!-- tiles -->
+<g fill="#16264a"><rect x="0" y="400" width="140" height="80"/><rect x="280" y="400" width="140" height="80"/></g>
+<!-- mirror -->
+<rect x="120" y="40" width="260" height="190" rx="95" fill="#c9a24a" opacity=".9"/>
+<rect x="132" y="52" width="236" height="166" rx="83" fill="url(#mir)"/>
+<path d="M170 80q40-20 70 10" stroke="#8fa6d6" stroke-width="8" fill="none" stroke-linecap="round" opacity=".5"/>
+<!-- shelf with tools -->
+<rect x="120" y="244" width="260" height="10" rx="4" fill="#c9a24a"/>
+<rect x="150" y="214" width="18" height="30" rx="4" fill="#e9e5dd"/><rect x="153" y="206" width="12" height="10" rx="2" fill="#d62828"/>
+<rect x="180" y="222" width="26" height="22" rx="5" fill="#2b4a8a"/>
+<path d="M320 244l14-34 6 2-10 32z" fill="url(#chrome)"/>
+<circle cx="350" cy="234" r="9" fill="none" stroke="url(#chrome)" stroke-width="4"/><circle cx="362" cy="234" r="9" fill="none" stroke="url(#chrome)" stroke-width="4"/>
+<!-- chair shadow -->
+<ellipse cx="250" cy="420" rx="130" ry="16" fill="#07101f" opacity=".6"/>
+<!-- chair base -->
+<rect x="236" y="350" width="28" height="56" fill="url(#chrome)"/>
+<ellipse cx="250" cy="410" rx="70" ry="12" fill="url(#chrome)"/>
+<!-- seat -->
+<rect x="160" y="300" width="180" height="52" rx="18" fill="url(#leather)"/>
+<rect x="160" y="336" width="180" height="16" rx="8" fill="#8f1717"/>
+<!-- backrest -->
+<path d="M180 300V170q0-30 30-30h80q30 0 30 30v130z" fill="url(#leather)"/>
+<path d="M296 150q14 4 14 24v126h-14z" fill="#8f1717" opacity=".55"/>
+<g stroke="#a01b1b" stroke-width="3" opacity=".8"><path d="M210 170v120M250 165v125M290 170v120"/></g>
+<!-- headrest -->
+<rect x="215" y="104" width="70" height="30" rx="14" fill="url(#leather)"/>
+<rect x="244" y="132" width="12" height="12" fill="url(#chrome)"/>
+<!-- arms -->
+<rect x="140" y="262" width="56" height="18" rx="9" fill="url(#chrome)"/><rect x="304" y="262" width="56" height="18" rx="9" fill="url(#chrome)"/>
+<rect x="150" y="278" width="10" height="34" fill="#8b93a3"/><rect x="340" y="278" width="10" height="34" fill="#8b93a3"/>
+<!-- footrest -->
+<rect x="196" y="370" width="108" height="10" rx="5" fill="url(#chrome)"/>
+<!-- barber pole -->
+<rect x="466" y="78" width="56" height="22" rx="10" fill="url(#chrome)"/>
+<rect x="466" y="312" width="56" height="22" rx="10" fill="url(#chrome)"/>
+<g clip-path="url(#pole)"><rect class="spin" x="440" y="40" width="110" height="320" fill="url(#stripe)"/><rect x="472" y="96" width="14" height="220" fill="#fff" opacity=".25"/><rect x="500" y="96" width="16" height="220" fill="#000" opacity=".15"/></g>
+<rect x="490" y="334" width="8" height="46" fill="#8b93a3"/>
+<!-- lamp light -->
+<circle cx="60" cy="70" r="26" fill="#f4d58d" opacity=".25"/><circle cx="60" cy="70" r="12" fill="#f4d58d"/>
+<rect x="57" y="0" width="6" height="58" fill="#8b93a3"/>
+</svg>
+</div></header>
+
+<style>
+#uslugi .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px)}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-bottom:1px solid var(--soft)}
+.list h3{font-size:20px;margin:0}
+.list p{margin:2px 0 0;color:var(--mute);font-size:15px}
+.list .dots{flex:1;border-bottom:2px dotted var(--soft);transform:translateY(-4px)}
+.list b{font-size:22px;color:var(--red);white-space:nowrap}
+.list .t{font-size:14px;color:var(--mute);white-space:nowrap}
+@media(max-width:820px){#uslugi .wrap{grid-template-columns:minmax(0,1fr)}.list .dots{display:none}.list li{flex-wrap:wrap}.list li>div:first-child{flex:1 1 100%}}
+</style>
+<section class="band" id="uslugi"><div class="wrap">
+<div>
+<h2>Usługi i cennik</h2>
+<p>Każda wizyta zaczyna się od krótkiej rozmowy: co chcesz zmienić, jak układasz włosy na co dzień. Potem robimy swoje.</p>
+<p class="demo">Ceny i usługi przykładowe — strona demonstracyjna.</p>
+</div>
+<ul class="list" id="cennik"></ul>
+</div></section>
+
+<style>
+#o-nas{background:var(--red);color:#fff}
+#o-nas .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+#o-nas h2{grid-column:1/-1;margin:0}
+#o-nas h3{font-size:22px}
+#o-nas p{margin:0;color:#ffe3e3}
+@media(max-width:820px){#o-nas .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="o-nas"><div class="wrap">
+<h2>Mały zakład, duża dbałość o szczegół</h2>
+<div><h3>Bez pośpiechu</h3><p>Na każde strzyżenie rezerwujemy pełny czas. Nie wciskamy klientów „na zakładkę”.</p></div>
+<div><h3>Gorący ręcznik i brzytwa</h3><p>Golenie robimy klasycznie: ciepły ręcznik, olejek, piana i jednorazowe ostrze.</p></div>
+<div><h3>Czysto i sterylnie</h3><p>Narzędzia dezynfekujemy po każdym kliencie. Peleryny i ręczniki są zawsze świeże.</p></div>
+</div></section>
+
+<style>
+#godziny .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-radius:10px}
+.hours li:nth-child(odd){background:var(--soft)}
+.hours li.today{background:var(--navy);color:#fff;font-weight:600}
+.status{display:inline-block;margin-top:8px;padding:6px 14px;border-radius:999px;font-weight:600;background:var(--soft)}
+.status.open{background:#1f7a3a;color:#fff}
+form{display:grid;gap:14px;background:var(--navy);color:#fff;padding:clamp(20px,3vw,32px);border-radius:20px}
+form h2{font-size:clamp(28px,4vw,40px)}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select{font:inherit;font-size:16px;min-height:48px;padding:0 14px;border-radius:10px;border:2px solid #34497a;background:#0f1a33;color:#fff}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.ok{display:none;background:#1f7a3a;padding:14px;border-radius:10px}
+form .demo{color:#b8c0d2}
+@media(max-width:820px){#godziny .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="godziny"><div class="wrap">
+<div>
+<h2>Godziny otwarcia</h2>
+<ul class="hours" id="hours"></ul>
+<span class="status" id="status"></span>
+</div>
+<form id="rezerwacja" novalidate>
+<h2>Umów wizytę</h2>
+<label>Imię<input id="f-name" autocomplete="given-name" required></label>
+<label>Telefon<input id="f-tel" type="tel" autocomplete="tel" required></label>
+<label>Usługa<select id="f-usl"></select></label>
+<div class="row">
+<label>Dzień<input id="f-date" type="date" required></label>
+<label>Godzina<select id="f-time"></select></label>
+</div>
+<button class="btn" type="submit">Wyślij prośbę o rezerwację</button>
+<p class="ok" id="ok" role="status"></p>
+<p class="demo">Wersja demonstracyjna: formularz niczego nie wysyła. Na stronie klienta trafia na jego maila lub do systemu rezerwacji.</p>
+</form>
+</div></section>
+
+<style>
+#kontakt{background:var(--navy);color:#fff}
+#kontakt .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+#kontakt h2{grid-column:1/-1;margin:0}
+#kontakt h3{font-size:18px;color:#ff8a8a;margin-bottom:6px}
+#kontakt p{margin:0;font-size:18px}
+footer{background:#0a1226;color:#8f99ad;font-size:14px;text-align:center;padding:24px 16px}
+@media(max-width:820px){#kontakt .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="kontakt"><div class="wrap">
+<h2>Kontakt</h2>
+<div><h3>Adres</h3><p>ul. Przykładowa 12<br>00-000 Miasto</p></div>
+<div><h3>Telefon</h3><p><a href="tel:+48555000000">+48 555 000 000</a></p></div>
+<div><h3>Instagram</h3><p>@barber.ostrze</p></div>
+<p class="demo" style="color:#8f99ad;font-size:13px">Dane kontaktowe fikcyjne.</p>
+</div></section>
+<footer>Barber Ostrze — strona demonstracyjna, firma fikcyjna.</footer>
+
+<style>.spin{animation:sp 3s linear infinite}@keyframes sp{to{transform:translateY(-49px)}}</style>
+<script>
+{
+const uslugi=[
+["Strzyżenie męskie","Konsultacja, mycie, strzyżenie, stylizacja",60,"45 min"],
+["Strzyżenie maszynką","Jedna długość na całą głowę",40,"20 min"],
+["Fade / skin fade","Precyzyjne cieniowanie do skóry",70,"50 min"],
+["Trymowanie brody","Kształt, kontur, olejek do brody",45,"30 min"],
+["Golenie brzytwą","Gorący ręcznik, piana, brzytwa",55,"40 min"],
+["Combo: włosy + broda","Pełny zestaw, najczęściej wybierany",95,"75 min"],
+["Strzyżenie juniora","Do 12 lat",45,"30 min"]];
+document.getElementById('cennik').innerHTML=uslugi.map(u=>`<li><div><h3>${u[0]}</h3><p>${u[1]}</p></div><span class="dots"></span><span class="t">${u[3]}</span><b>${u[2]} zł</b></li>`).join('');
+document.getElementById('f-usl').innerHTML=uslugi.map(u=>`<option>${u[0]} — ${u[2]} zł</option>`).join('');
+const dni=["Niedziela","Poniedziałek","Wtorek","Środa","Czwartek","Piątek","Sobota"];
+const godz={0:[10,15],1:[9,20],2:[9,20],3:[9,20],4:[9,20],5:[9,20],6:[9,16]};
+const now=new Date(),d=now.getDay();
+const order=[1,2,3,4,5,6,0];
+document.getElementById('hours').innerHTML=order.map(i=>`<li class="${i===d?'today':''}"><span>${dni[i]}${i===d?' (dziś)':''}</span><span>${godz[i][0]}:00–${godz[i][1]}:00</span></li>`).join('');
+const h=now.getHours()+now.getMinutes()/60,st=document.getElementById('status');
+const open=h>=godz[d][0]&&h<godz[d][1];
+st.textContent=open?`Teraz otwarte, do ${godz[d][1]}:00`:'Teraz zamknięte';
+if(open)st.classList.add('open');
+const ds=document.getElementById('f-date'),ts=document.getElementById('f-time');
+const pad=n=>String(n).padStart(2,'0');
+const loc=x=>`${x.getFullYear()}-${pad(x.getMonth()+1)}-${pad(x.getDate())}`;
+ds.min=loc(now);
+function slots(){
+ const v=ds.value?new Date(ds.value+'T12:00'):now,g=godz[v.getDay()],cur=ts.value,a=[];
+ for(let t=g[0];t<g[1];t+=.5)a.push(`${t|0}:${t%1?'30':'00'}`);
+ ts.innerHTML=a.map(x=>`<option>${x}</option>`).join('');
+ if(a.includes(cur))ts.value=cur;
+}
+slots();ds.addEventListener('change',slots);
+const f=document.getElementById('rezerwacja'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=document.getElementById('f-name').value.trim(),t=document.getElementById('f-tel').value.trim();
+ ok.style.display='block';
+ if(!n||!t||!ds.value){ok.style.background='#b51f1f';ok.textContent='Uzupełnij imię, telefon i dzień wizyty.';return}
+ ok.style.background='#1f7a3a';
+ ok.textContent='';
+ ok.append(`Dziękujemy, ${n}! W prawdziwej wersji strony prośba o termin ${ds.value}, ${ts.value} trafiłaby teraz do zakładu.`);
+ f.reset();slots();
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

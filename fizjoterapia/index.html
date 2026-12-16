@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fizjoterapia Ruch demo</title>
+<meta name="claude:search" content="Demonstracyjna strona internetowa fikcyjnego gabinetu fizjoterapii z listą usług i cen, przebiegiem pierwszej wizyty, wyborem problemu, formularzem rezerwacji i kontaktem. Spokojna biało-morska kolorystyka z koralowym akcentem i ilustracją osoby rozciągającej się na macie. Przykład strony-wizytówki dla lokalnej firmy, portfolio web designu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1d22);--ink:light-dark(#10282e,#e8f3f4);--sea:#0e5e6f;--sea2:#127487;--cor:#ff6b4a;--soft:light-dark(#e6f2f3,#12303a);--mute:light-dark(#4b6268,#a7c1c6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0 0 .45em}
+h2{font-size:clamp(32px,4.8vw,46px)}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:14px;background:var(--cor);color:#fff;font-weight:800;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid var(--cor);outline-offset:3px}
+.demo{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--soft)}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px;color:var(--sea2)}
+:root[data-theme=dark] .logo{color:#7fd0dc}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--mute);font-weight:600}nav ul a:hover{color:var(--ink)}
+nav .btn{min-height:44px;padding:0 18px}
+@media(max-width:700px){nav ul{display:none}}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M7 15q6-10 12 0" fill="none" stroke="#ff6b4a" stroke-width="3" stroke-linecap="round"/></svg>Fizjoterapia Ruch</a>
+<ul><li><a href="#uslugi">Usługi</a></li><li><a href="#wizyta">Pierwsza wizyta</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+<a class="btn" href="#rezerwacja">Umów wizytę</a>
+</div></nav>
+
+<style>
+.hero{background:var(--sea);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6.2vw,70px)}
+.hero p{font-size:19px;max-width:33em;color:#d4ecef}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.ghost{background:transparent;border:2px solid #fff}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.pills span{padding:8px 14px;border-radius:999px;background:#ffffff1f;font-weight:600;font-size:15px}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:540px;margin:0 auto}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+<div>
+<h1>Wróć do ruchu bez bólu</h1>
+<p>Gabinet fizjoterapii dla osób z bólem kręgosłupa, po urazach, operacjach i dla sportowców. Szukamy przyczyny bólu, a nie tylko go wyciszamy.</p>
+<div class="cta"><a class="btn" href="#rezerwacja">Zarezerwuj wizytę</a><a class="btn ghost" href="#uslugi">Usługi i ceny</a></div>
+<div class="pills"><span>Wizyty 60 min</span><span>Plan ćwiczeń do domu</span><span>Wizyty domowe</span></div>
+</div>
+<svg viewBox="0 0 600 460" role="img" aria-label="Ilustracja: osoba rozciągająca się na macie z taśmą oporową, obok model kręgosłupa">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a8aa0"/><stop offset="1" stop-color="#0e5e6f"/></linearGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1c3a0"/><stop offset="1" stop-color="#d89a72"/></linearGradient>
+</defs>
+<rect width="600" height="460" rx="28" fill="url(#sky)"/>
+<circle cx="470" cy="110" r="150" fill="#ffffff" opacity=".07"/>
+<circle cx="470" cy="110" r="90" fill="#ffffff" opacity=".07"/>
+<!-- window -->
+<rect x="60" y="50" width="150" height="190" rx="14" fill="#2aa3ba" opacity=".55"/><path d="M135 50v190M60 145h150" stroke="#0e5e6f" stroke-width="6"/>
+<!-- floor -->
+<rect x="0" y="372" width="600" height="88" fill="#0b4c5a"/>
+<!-- mat -->
+<ellipse cx="300" cy="392" rx="230" ry="14" fill="#06323c" opacity=".6"/>
+<rect x="80" y="364" width="440" height="24" rx="12" fill="#ff6b4a"/>
+<rect x="80" y="364" width="440" height="8" rx="4" fill="#ff9a80"/>
+<!-- person: lying, leg raised with band -->
+<g>
+<!-- torso -->
+<path d="M150 350q60-18 150-10l6 26h-160z" fill="#ffffff"/>
+<path d="M150 356q70-10 150-4l4 14h-158z" fill="#d9e9ec"/>
+<!-- head -->
+<circle cx="132" cy="340" r="22" fill="url(#skin)"/>
+<path d="M112 334q8-26 36-18q-12 2-14 14q-12-6-22 4z" fill="#3b2a22"/>
+<!-- arm pulling band -->
+<path d="M210 344q40-60 92-128" stroke="url(#skin)" stroke-width="16" fill="none" stroke-linecap="round"/>
+<!-- leggings hips -->
+<path d="M296 338q30-4 44 10l-6 20h-38z" fill="#13343d"/>
+<!-- raised leg -->
+<path d="M326 350L388 150" stroke="#13343d" stroke-width="30" stroke-linecap="round"/>
+<path d="M330 346L392 150" stroke="#1f4a55" stroke-width="10" stroke-linecap="round" opacity=".6"/>
+<!-- foot -->
+<ellipse cx="394" cy="132" rx="14" ry="24" transform="rotate(18 394 132)" fill="url(#skin)"/>
+<!-- other leg on mat -->
+<path d="M330 360h150" stroke="#13343d" stroke-width="28" stroke-linecap="round"/>
+<ellipse cx="490" cy="354" rx="22" ry="11" fill="url(#skin)"/>
+<!-- band -->
+<path d="M300 218Q360 100 400 118" stroke="#ffd166" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="300" cy="216" r="11" fill="url(#skin)"/>
+</g>
+<!-- spine model -->
+<g transform="translate(520 170)">
+<rect x="-3" y="-20" width="6" height="190" fill="#9fc9d1"/>
+<g fill="#ffffff"><rect x="-16" y="-14" width="32" height="12" rx="5"/><rect x="-17" y="4" width="34" height="13" rx="5"/><rect x="-18" y="23" width="36" height="14" rx="5"/><rect x="-19" y="43" width="38" height="14" rx="5"/><rect x="-20" y="63" width="40" height="15" rx="5"/><rect x="-21" y="84" width="42" height="15" rx="5"/><rect x="-22" y="105" width="44" height="16" rx="5"/></g>
+<g fill="#ff6b4a"><rect x="-12" y="-2" width="24" height="4" rx="2"/><rect x="-13" y="19" width="26" height="4" rx="2"/><rect x="-14" y="39" width="28" height="4" rx="2"/><rect x="-15" y="59" width="30" height="4" rx="2"/><rect x="-16" y="80" width="32" height="4" rx="2"/><rect x="-17" y="101" width="34" height="4" rx="2"/></g>
+<rect x="-30" y="168" width="60" height="10" rx="5" fill="#9fc9d1"/>
+</g>
+</svg>
+</div></header>
+
+<style>
+#problem{background:var(--soft)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+.chips button{min-height:48px;padding:0 18px;border-radius:999px;border:2px solid var(--sea2);background:var(--bg);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--sea2);color:#fff}
+.ans{background:var(--bg);border-radius:20px;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center}
+.ans h3{font-size:26px}
+.ans p{margin:0;color:var(--mute)}
+.ans ul{margin:0;padding-left:20px}
+@media(max-width:760px){.ans{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="problem"><div class="wrap">
+<h2>Z czym przychodzisz?</h2>
+<p>Wybierz, co Ci dolega, a zobaczysz, jak zwykle wygląda u nas terapia.</p>
+<div class="chips" id="chips"></div>
+<div class="ans" id="ans"></div>
+<p class="demo" style="margin-top:14px">Opisy przykładowe — strona demonstracyjna. Dokładny plan terapii ustala fizjoterapeuta po badaniu.</p>
+</div></section>
+
+<style>
+.svc{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.svc li{border:2px solid var(--soft);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.svc h3{font-size:21px;margin:0}
+.svc p{margin:0;color:var(--mute);font-size:15px;flex:1}
+.svc .pr{display:flex;justify-content:space-between;align-items:baseline;margin-top:12px}
+.svc b{font-size:24px;color:var(--sea2)}
+:root[data-theme=dark] .svc b{color:#7fd0dc}
+.svc small{color:var(--mute)}
+</style>
+<section class="band" id="uslugi"><div class="wrap">
+<h2>Usługi i ceny</h2>
+<p class="demo">Ceny przykładowe — strona demonstracyjna.</p>
+<ul class="svc" id="svc"></ul>
+</div></section>
+
+<style>
+#wizyta{background:var(--sea);color:#fff}
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px;counter-reset:s}
+.tl div{border-top:4px solid var(--cor);padding-top:16px}
+.tl b{display:block;font-size:20px;margin-bottom:6px}
+.tl span{color:#d4ecef;font-size:15px}
+.tl i{font-style:normal;font-weight:800;color:#ffb4a3;font-size:14px}
+@media(max-width:820px){.tl{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:480px){.tl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="wizyta"><div class="wrap">
+<h2>Jak wygląda pierwsza wizyta</h2>
+<p style="color:#d4ecef;max-width:40em">Trwa około godziny. Weź wygodny strój i, jeśli masz, wyniki badań: RTG, rezonans albo wypis ze szpitala.</p>
+<div class="tl">
+<div><i>ok. 10 min</i><b>Rozmowa</b><span>Pytamy, co boli, od kiedy i w jakich sytuacjach się nasila.</span></div>
+<div><i>ok. 15 min</i><b>Badanie</b><span>Sprawdzamy zakres ruchu, siłę mięśni i postawę.</span></div>
+<div><i>ok. 25 min</i><b>Terapia</b><span>Pierwsze techniki manualne lub ćwiczenia, dobrane do problemu.</span></div>
+<div><i>ok. 10 min</i><b>Plan</b><span>Dostajesz ćwiczenia do domu i plan kolejnych wizyt.</span></div>
+</div>
+</div></section>
+
+<style>
+#rez .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:11px 16px;border-radius:12px}
+.hours li:nth-child(odd){background:var(--soft)}
+.hours li.today{background:var(--sea2);color:#fff;font-weight:800}
+.ct h3{font-size:18px;margin:22px 0 4px;color:var(--cor)}
+.ct p{margin:0;font-size:18px}
+form{background:var(--soft);border-radius:22px;padding:clamp(18px,3vw,30px);display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,select,textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 14px;border-radius:12px;border:2px solid light-dark(#c4dde1,#24505c);background:var(--bg);color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.ok{display:none;padding:14px;border-radius:12px;color:#fff;margin:0}
+@media(max-width:860px){#rez .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="rez"><div class="wrap">
+<div id="kontakt">
+<h2>Godziny i kontakt</h2>
+<ul class="hours" id="hours"></ul>
+<div class="ct">
+<h3>Adres</h3><p>ul. Przykładowa 21, lokal 3<br>00-000 Miasto</p>
+<h3>Telefon</h3><p><a href="tel:+48555000222">+48 555 000 222</a></p>
+<h3>Dojazd</h3><p>Parter, wejście bez schodów. Parking przed budynkiem.</p>
+<p class="demo" style="margin-top:12px">Dane kontaktowe fikcyjne.</p>
+</div>
+</div>
+<form id="rezerwacja" novalidate>
+<h2>Umów wizytę</h2>
+<div class="row"><label>Imię i nazwisko<input id="r-name" autocomplete="name"></label><label>Telefon<input id="r-tel" type="tel" autocomplete="tel"></label></div>
+<label>Usługa<select id="r-svc"></select></label>
+<div class="row"><label>Preferowany dzień<input id="r-date" type="date"></label><label>Pora dnia<select id="r-pora"><option>Rano (8–12)</option><option>Popołudnie (12–16)</option><option>Wieczór (16–20)</option></select></label></div>
+<label>Krótko: co dolega? (opcjonalnie)<textarea id="r-opis"></textarea></label>
+<button class="btn" type="submit">Wyślij prośbę o termin</button>
+<p class="ok" id="ok" role="status"></p>
+<p class="demo">Wersja demonstracyjna: formularz niczego nie wysyła. Na stronie gabinetu trafia na jego maila albo do systemu rezerwacji.</p>
+</form>
+</div></section>
+<footer style="background:var(--sea);color:#b8dde2;text-align:center;padding:24px 16px;font-size:14px">Fizjoterapia Ruch — strona demonstracyjna, firma fikcyjna.</footer>
+
+<script>
+{
+const S=[["Konsultacja z terapią","Pierwsza wizyta: wywiad, badanie, terapia i plan.","60 min",180],["Terapia manualna","Praca na stawach, mięśniach i powięzi.","50 min",160],["Rehabilitacja pourazowa","Po skręceniach, złamaniach i operacjach.","60 min",170],["Masaż leczniczy","Rozluźnienie napiętych mięśni pleców i karku.","45 min",140],["Kinesiotaping","Plastrowanie wspierające mięśnie i stawy.","20 min",60],["Wizyta domowa","Dla osób, które nie mogą przyjechać.","60 min",250]];
+const PR={
+"Ból pleców":["Ból kręgosłupa","Najczęstszy powód wizyt. Zwykle łączymy terapię manualną z ćwiczeniami wzmacniającymi brzuch i plecy.",["Badanie postawy i ruchomości","Terapia manualna","Ćwiczenia stabilizujące do domu"],"zwykle 4–6 wizyt"],
+"Kolano":["Kolano","Ból przy schodach, bieganiu albo po urazie. Sprawdzamy, czy problem nie zaczyna się w biodrze lub stopie.",["Testy więzadeł i rzepki","Praca na mięśniach uda","Stopniowy powrót do sportu"],"zwykle 4–8 wizyt"],
+"Bark":["Bark","Ból przy podnoszeniu ręki albo spaniu na boku. Pracujemy nad zakresem ruchu i siłą mięśni stożka rotatorów.",["Ocena zakresu ruchu","Mobilizacje stawu","Ćwiczenia z taśmą"],"zwykle 5–8 wizyt"],
+"Po operacji":["Po operacji","Prowadzimy rehabilitację zgodnie z zaleceniami lekarza operującego. Weź ze sobą wypis.",["Kontrola obrzęku i blizny","Odzyskanie zakresu ruchu","Odbudowa siły"],"plan ustalany indywidualnie"],
+"Sport":["Kontuzje sportowe","Dla biegaczy, piłkarzy i osób trenujących na siłowni. Celem jest bezpieczny powrót do treningów.",["Analiza ruchu","Terapia i taping","Plan powrotu do treningu"],"zależy od urazu"]};
+const zl=n=>n+' zł';
+document.getElementById('svc').innerHTML=S.map(s=>`<li><h3>${s[0]}</h3><p>${s[1]}</p><div class="pr"><b>${zl(s[3])}</b><small>${s[2]}</small></div></li>`).join('');
+document.getElementById('r-svc').innerHTML=S.map(s=>`<option>${s[0]} — ${zl(s[3])}</option>`).join('');
+const ch=document.getElementById('chips'),ans=document.getElementById('ans'),K=Object.keys(PR);
+ch.innerHTML=K.map((k,i)=>`<button type="button" data-k="${k}" aria-pressed="${i?'false':'true'}">${k}</button>`).join('');
+const show=k=>{const p=PR[k];ans.innerHTML=`<div><h3>${p[0]}</h3><p>${p[1]}</p></div><div><ul>${p[2].map(x=>`<li>${x}</li>`).join('')}</ul><p style="margin-top:10px"><b>Czas terapii:</b> ${p[3]}</p></div>`;ch.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))};
+ch.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
+show(K[0]);
+const dni=["Niedziela","Poniedziałek","Wtorek","Środa","Czwartek","Piątek","Sobota"];
+const G={1:"8:00–20:00",2:"8:00–20:00",3:"8:00–20:00",4:"8:00–20:00",5:"8:00–18:00",6:"9:00–13:00",0:"Zamknięte"};
+const d=new Date().getDay();
+document.getElementById('hours').innerHTML=[1,2,3,4,5,6,0].map(i=>`<li class="${i===d?'today':''}"><span>${dni[i]}${i===d?' (dziś)':''}</span><span>${G[i]}</span></li>`).join('');
+const now=new Date(),pad=n=>String(n).padStart(2,'0');
+document.getElementById('r-date').min=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+const f=document.getElementById('rezerwacja'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{
+ e.preventDefault();ok.style.display='block';
+ const n=document.getElementById('r-name').value.trim(),t=document.getElementById('r-tel').value.trim();
+ if(!n||!t){ok.style.background='#b3261e';ok.textContent='Podaj imię i telefon, żebyśmy mogli oddzwonić z terminem.';return}
+ ok.style.background='#127487';ok.textContent='';
+ ok.append(`Dziękujemy, ${n}! W prawdziwej wersji strony prośba o wizytę trafiłaby teraz do gabinetu, a ktoś oddzwoniłby z terminem.`);
+ f.reset();
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
