@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trattoria Oliwka demo</title>
+<meta name="claude:search" content="Demonstracyjna strona internetowa fikcyjnej włoskiej restauracji z menu podzielonym na kategorie, oznaczeniami dań wegetariańskich i ostrych, rezerwacją stolika z wyborem liczby osób, godzinami otwarcia i kontaktem. Głęboka bordowa kolorystyka z szafranowym akcentem i ilustracją pizzy na drewnianej łopacie. Przykład strony-wizytówki dla lokalnej firmy, portfolio web designu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf3,#1a0d11);--ink:light-dark(#2a1418,#f6ece4);--wine:#5a1428;--wine2:#741b34;--saf:#f2a541;--soft:light-dark(#f6ebe0,#2a161c);--mute:light-dark(#6e5458,#c9b3b0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.05;margin:0 0 .45em}
+h2{font-size:clamp(34px,5vw,50px)}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:999px;background:var(--saf);color:#2a1418;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--saf);outline-offset:3px}
+.demo{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:var(--wine);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px)}
+.logo{font-family:Fraunces,serif;font-size:24px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;opacity:.85}nav ul a:hover{opacity:1}
+nav .btn{min-height:44px;padding:0 18px}
+@media(max-width:700px){nav ul{display:none}}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#top"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C9 15 13 9 20 4" stroke="#9bb35a" stroke-width="2" fill="none"/><ellipse cx="9" cy="13" rx="4" ry="5.5" transform="rotate(-35 9 13)" fill="#6b7a33"/><ellipse cx="16" cy="9" rx="3" ry="4.5" transform="rotate(-35 16 9)" fill="#9bb35a"/></svg>Trattoria Oliwka</a>
+<ul><li><a href="#menu">Menu</a></li><li><a href="#rezerwacja">Rezerwacja</a></li><li><a href="#kontakt">Kontakt</a></li></ul>
+<a class="btn" href="#rezerwacja">Zarezerwuj stolik</a>
+</div></nav>
+
+<style>
+.hero{background:var(--wine);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(42px,7vw,80px)}
+.hero p{font-size:19px;max-width:32em;color:#f1d9d6}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.facts{display:flex;gap:30px;flex-wrap:wrap;margin-top:34px}
+.facts b{display:block;font-family:Fraunces,serif;font-size:34px;line-height:1;color:var(--saf)}
+.facts span{font-size:14px;color:#f1d9d6}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:840px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:540px;margin:0 auto}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+<div>
+<h1>Pizza z pieca opalanego drewnem</h1>
+<p>Mała włoska trattoria w sąsiedztwie. Ciasto dojrzewa 48 godzin, makaron robimy na miejscu, a sos pomidorowy gotujemy codziennie rano.</p>
+<div class="cta"><a class="btn" href="#rezerwacja">Zarezerwuj stolik</a><a class="btn ghost" href="#menu">Zobacz menu</a></div>
+<div class="facts"><div><b>48 h</b><span>dojrzewa ciasto</span></div><div><b>90 s</b><span>w piecu 450°C</span></div><div><b>40</b><span>miejsc</span></div></div>
+</div>
+<svg viewBox="0 0 600 460" role="img" aria-label="Ilustracja: pizza margherita na drewnianej łopacie, kieliszek wina i gałązka bazylii">
+<defs>
+<radialGradient id="crust" cx=".5" cy=".5" r=".5"><stop offset=".82" stop-color="#e9a24e"/><stop offset="1" stop-color="#b9692a"/></radialGradient>
+<radialGradient id="sauce" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#e0452b"/><stop offset="1" stop-color="#b5281c"/></radialGradient>
+<linearGradient id="peel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c98d55"/><stop offset="1" stop-color="#8f5a2e"/></linearGradient>
+<linearGradient id="wine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9c1f3c"/><stop offset="1" stop-color="#4a0e1e"/></linearGradient>
+<radialGradient id="glow" cx=".4" cy=".45" r=".6"><stop offset="0" stop-color="#8a2440"/><stop offset="1" stop-color="#5a1428" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="460" fill="url(#glow)"/>
+<!-- table -->
+<rect x="0" y="360" width="600" height="100" fill="#3e0d1b"/>
+<!-- peel -->
+<ellipse cx="270" cy="392" rx="220" ry="20" fill="#2a0812" opacity=".5"/>
+<rect x="420" y="236" width="170" height="26" rx="13" fill="url(#peel)" transform="rotate(-8 420 250)"/>
+<ellipse cx="260" cy="270" rx="190" ry="120" fill="url(#peel)"/>
+<ellipse cx="260" cy="264" rx="190" ry="118" fill="#d69a60"/>
+<!-- pizza -->
+<ellipse cx="258" cy="262" rx="160" ry="98" fill="url(#crust)"/>
+<ellipse cx="258" cy="260" rx="136" ry="82" fill="url(#sauce)"/>
+<g fill="#fff6e8"><ellipse cx="210" cy="232" rx="28" ry="17"/><ellipse cx="300" cy="226" rx="24" ry="15"/><ellipse cx="250" cy="280" rx="30" ry="18"/><ellipse cx="330" cy="280" rx="22" ry="14"/><ellipse cx="180" cy="285" rx="20" ry="12"/></g>
+<g fill="#f5e2c3"><ellipse cx="215" cy="228" rx="12" ry="6"/><ellipse cx="255" cy="275" rx="12" ry="6"/></g>
+<g fill="#3f8a3a"><path d="M228 252q14-18 30-6q-14 14-30 6z"/><path d="M290 254q10-20 28-10q-12 16-28 10z"/><path d="M192 262q12-16 26-6q-12 12-26 6z"/><path d="M300 300q16-12 26 2q-16 8-26-2z"/></g>
+<g fill="#6b3a1a" opacity=".6"><circle cx="150" cy="250" r="5"/><circle cx="370" cy="240" r="6"/><circle cx="260" cy="180" r="4"/><circle cx="330" cy="330" r="5"/></g>
+<!-- wine glass -->
+<g transform="translate(500 120)">
+<path d="M-38 0h76q4 70-38 92Q-42 70-38 0z" fill="#ffffff" opacity=".18"/>
+<path d="M-36 30h72q-2 50-36 62Q-34 80-36 30z" fill="url(#wine)"/>
+<path d="M-24 10q-6 40 6 70" stroke="#fff" stroke-width="5" fill="none" opacity=".35" stroke-linecap="round"/>
+<rect x="-3" y="92" width="6" height="120" fill="#ffffff" opacity=".35"/>
+<ellipse cx="0" cy="214" rx="36" ry="8" fill="#ffffff" opacity=".3"/>
+</g>
+<!-- basil sprig -->
+<g transform="translate(90 120) rotate(-20)"><path d="M0 0q20 40 10 90" stroke="#2f6b2c" stroke-width="4" fill="none"/><g fill="#3f8a3a"><path d="M4 20q-30-10-26 14q18 4 26-14z"/><path d="M8 40q30-12 28 12q-18 6-28-12z"/><path d="M8 64q-28-6-22 16q16 2 22-16z"/></g></g>
+</svg>
+</div></header>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 8px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--wine2);background:transparent;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+:root[data-theme=dark] .tabs button{border-color:#c9748a}
+.tabs button[aria-pressed=true]{background:var(--wine2);color:#fff;border-color:var(--wine2)}
+.dishes{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.dishes li{display:flex;gap:12px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--soft)}
+.dishes div{flex:1}
+.dishes h3{font-size:21px;margin:0;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dishes p{margin:2px 0 0;color:var(--mute);font-size:15px}
+.dishes b{font-family:Fraunces,serif;font-size:22px;white-space:nowrap}
+.tg{font-family:Inter,sans-serif;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px}
+.tg.v{background:#e3efd1;color:#3d5a14}.tg.h{background:#fde0d6;color:#a3311c}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:14px;color:var(--mute);align-items:center}
+@media(max-width:820px){.dishes{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="menu"><div class="wrap">
+<h2>Menu</h2>
+<div class="tabs" id="tabs" role="group" aria-label="Kategorie menu"></div>
+<ul class="dishes" id="dishes"></ul>
+<div class="legend"><span><span class="tg v">wege</span> danie wegetariańskie</span><span><span class="tg h">ostre</span> danie pikantne</span><span class="demo">Menu i ceny przykładowe — strona demonstracyjna.</span></div>
+</div></section>
+
+<style>
+#rez{background:var(--soft)}
+#rez .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);align-items:start}
+#rez .lead{color:var(--mute);max-width:30em}
+.hours{list-style:none;margin:20px 0 0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:11px 16px;border-radius:12px}
+.hours li:nth-child(odd){background:var(--bg)}
+.hours li.today{background:var(--wine2);color:#fff;font-weight:700}
+.status{display:inline-block;margin-top:12px;padding:6px 14px;border-radius:999px;font-weight:700;background:var(--bg)}
+.status.open{background:#3d7a2e;color:#fff}
+form{background:var(--wine);color:#fff;border-radius:22px;padding:clamp(18px,3vw,30px);display:grid;gap:14px}
+form h2{font-size:clamp(28px,4vw,38px)}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+form input,form select{font:inherit;font-size:16px;min-height:48px;padding:0 14px;border-radius:12px;border:2px solid #8a3a50;background:#3e0d1b;color:#fff}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.ppl{display:flex;align-items:center;gap:10px}
+.ppl button{width:48px;height:48px;border-radius:50%;border:2px solid #fff;background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.ppl output{font-family:Fraunces,serif;font-size:32px;min-width:2ch;text-align:center}
+.ok{display:none;padding:14px;border-radius:12px;margin:0;color:#fff}
+form .demo{color:#e6c3c8;margin:0}
+@media(max-width:860px){#rez .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="rez"><div class="wrap">
+<div>
+<h2>Godziny otwarcia</h2>
+<p class="lead">Kuchnia przyjmuje zamówienia do 30 minut przed zamknięciem. Na grupy powyżej 8 osób najlepiej zadzwonić.</p>
+<ul class="hours" id="hours"></ul>
+<span class="status" id="status"></span>
+</div>
+<form id="rezerwacja" novalidate>
+<h2>Zarezerwuj stolik</h2>
+<div class="row"><label>Imię<input id="r-name" autocomplete="given-name"></label><label>Telefon<input id="r-tel" type="tel" autocomplete="tel"></label></div>
+<div class="row"><label>Dzień<input id="r-date" type="date"></label><label>Godzina<select id="r-time"></select></label></div>
+<div><span style="font-weight:600;font-size:15px">Liczba osób</span><div class="ppl"><button type="button" id="minus" aria-label="Mniej osób">−</button><output id="ppl">2</output><button type="button" id="plus" aria-label="Więcej osób">+</button></div></div>
+<label>Okazja (opcjonalnie)<select id="r-okazja"><option>Zwykła kolacja</option><option>Urodziny</option><option>Rocznica</option><option>Spotkanie firmowe</option></select></label>
+<button class="btn" type="submit">Zarezerwuj</button>
+<p class="ok" id="ok" role="status"></p>
+<p class="demo">Wersja demonstracyjna: formularz niczego nie wysyła. Na stronie restauracji rezerwacja trafia na jej maila lub do systemu rezerwacji.</p>
+</form>
+</div></section>
+
+<style>
+#kontakt{background:var(--wine);color:#fff}
+#kontakt .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+#kontakt h2{grid-column:1/-1;margin:0}
+#kontakt h3{font-size:20px;color:var(--saf);margin-bottom:4px}
+#kontakt p{margin:0;font-size:18px}
+@media(max-width:820px){#kontakt .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="kontakt"><div class="wrap">
+<h2>Kontakt</h2>
+<div><h3>Adres</h3><p>ul. Przykładowa 18<br>00-000 Miasto</p></div>
+<div><h3>Telefon</h3><p><a href="tel:+48555000444">+48 555 000 444</a></p></div>
+<div><h3>Na wynos</h3><p>Odbiór osobisty po telefonie. Pizza gotowa w około 15 minut.</p></div>
+<p class="demo" style="color:#e6c3c8">Dane kontaktowe fikcyjne.</p>
+</div></section>
+<footer style="background:#3e0d1b;color:#c9a3ab;text-align:center;padding:24px 16px;font-size:14px">Trattoria Oliwka — strona demonstracyjna, firma fikcyjna.</footer>
+
+<script>
+{
+const M={
+"Pizza":[["Margherita","Sos pomidorowy, fior di latte, bazylia, oliwa",32,"v"],["Diavola","Sos pomidorowy, mozzarella, pikantne salami, chili",39,"h"],["Prosciutto e funghi","Szynka cotto, pieczarki, mozzarella",38,""],["Quattro formaggi","Mozzarella, gorgonzola, parmezan, scamorza",41,"v"],["Ortolana","Grillowana cukinia, bakłażan, papryka, rukola",37,"v"],["Capricciosa","Szynka, pieczarki, karczochy, oliwki",40,""]],
+"Makarony":[["Spaghetti carbonara","Guanciale, żółtka, pecorino, czarny pieprz",36,""],["Tagliatelle al ragù","Wolno duszony sos mięsny, parmezan",38,""],["Penne all'arrabbiata","Pomidory, czosnek, chili, natka",31,"vh"],["Gnocchi z masłem szałwiowym","Domowe kopytka ziemniaczane, parmezan",34,"v"]],
+"Przystawki":[["Bruschetta","Pomidory, czosnek, bazylia na grzance",19,"v"],["Burrata","Burrata, pomidorki, pesto, grzanka",34,"v"],["Deska antipasti","Wędliny, sery, oliwki, grillowane warzywa",48,""]],
+"Desery":[["Tiramisu","Mascarpone, kawa, kakao",22,"v"],["Panna cotta","Z sosem z owoców leśnych",19,"v"],["Cannoli","Z ricottą i pistacjami",18,"v"]],
+"Napoje":[["Lemoniada domowa","Cytryna, mięta lub malina, 0,4 l",14,""],["Espresso","",9,""],["Cappuccino","",13,""],["Woda San Pellegrino","0,5 l",11,""]]};
+const tg=f=>(f.includes("v")?'<span class="tg v">wege</span>':"")+(f.includes("h")?'<span class="tg h">ostre</span>':"");
+const tabs=document.getElementById("tabs"),dl=document.getElementById("dishes"),K=Object.keys(M);
+tabs.innerHTML=K.map((k,i)=>`<button type="button" data-k="${k}" aria-pressed="${i?"false":"true"}">${k}</button>`).join("");
+const show=k=>{dl.innerHTML=M[k].map(d=>`<li><div><h3>${d[0]}${tg(d[3])}</h3>${d[1]?`<p>${d[1]}</p>`:""}</div><b>${d[2]} zł</b></li>`).join("");tabs.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k))};
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(b.dataset.k)});show(K[0]);
+const dni=["Niedziela","Poniedziałek","Wtorek","Środa","Czwartek","Piątek","Sobota"];
+const G={1:null,2:[12,22],3:[12,22],4:[12,22],5:[12,23],6:[12,23],0:[12,21]};
+const now=new Date(),d=now.getDay();
+document.getElementById("hours").innerHTML=[1,2,3,4,5,6,0].map(i=>`<li class="${i===d?"today":""}"><span>${dni[i]}${i===d?" (dziś)":""}</span><span>${G[i]?`${G[i][0]}:00–${G[i][1]}:00`:"Zamknięte"}</span></li>`).join("");
+const h=now.getHours()+now.getMinutes()/60,st=document.getElementById("status"),open=G[d]&&h>=G[d][0]&&h<G[d][1];
+st.textContent=open?`Teraz otwarte, do ${G[d][1]}:00`:"Teraz zamknięte";if(open)st.classList.add("open");
+const pad=n=>String(n).padStart(2,"0"),ds=document.getElementById("r-date"),ts=document.getElementById("r-time");
+ds.min=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+function slots(){const v=ds.value?new Date(ds.value+"T12:00"):now,g=G[v.getDay()],cur=ts.value;if(!g){ts.innerHTML="<option>W poniedziałki zamknięte</option>";return}const a=[];for(let t=g[0];t<=g[1]-1.5;t+=.5)a.push(`${t|0}:${t%1?"30":"00"}`);ts.innerHTML=a.map(x=>`<option>${x}</option>`).join("");if(a.includes(cur))ts.value=cur;else if(a.includes("19:00"))ts.value="19:00"}
+slots();ds.addEventListener("change",slots);
+let n=2;const out=document.getElementById("ppl"),setN=v=>{n=Math.max(1,Math.min(8,v));out.textContent=n};
+document.getElementById("minus").onclick=()=>setN(n-1);document.getElementById("plus").onclick=()=>setN(n+1);
+const f=document.getElementById("rezerwacja"),ok=document.getElementById("ok");
+f.addEventListener("submit",e=>{
+ e.preventDefault();ok.style.display="block";
+ const nm=document.getElementById("r-name").value.trim(),t=document.getElementById("r-tel").value.trim();
+ if(!nm||!t||!ds.value){ok.style.background="#b3261e";ok.textContent="Podaj imię, telefon i dzień rezerwacji.";return}
+ if(!G[new Date(ds.value+"T12:00").getDay()]){ok.style.background="#b3261e";ok.textContent="W poniedziałki restauracja jest zamknięta. Wybierz inny dzień.";return}
+ ok.style.background="#3d7a2e";ok.textContent="";
+ ok.append(`Dziękujemy, ${nm}! W prawdziwej wersji strony rezerwacja stolika dla ${n} ${n===1?"osoby":"osób"} na ${ds.value}, ${ts.value} trafiłaby teraz do restauracji.`);
+ f.reset();setN(2);slots();
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

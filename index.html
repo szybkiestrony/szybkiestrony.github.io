@@ -68,7 +68,7 @@ nav .btn{min-height:44px;padding:0 16px}
 <header class="hero band" id="top"><div class="wrap">
 <div>
 <h1>Strona dla Twojej firmy w tydzień</h1>
-<p>Robię proste, szybkie strony-wizytówki dla lokalnych firm: barberów, piekarni, gabinetów i warsztatów. Dobrze wyglądają na telefonie, mają rezerwacje, cenniki i kalkulatory.</p>
+<p>Robię proste, szybkie strony-wizytówki dla lokalnych firm: barberów, piekarni, restauracji, gabinetów i warsztatów. Dobrze wyglądają na telefonie, mają rezerwacje, cenniki i kalkulatory.</p>
 <div class="cta"><a class="btn" href="#realizacje">Zobacz przykłady</a><a class="btn ghost" href="#pakiety">Ceny</a></div>
 </div>
 <div class="stack" aria-hidden="true">
@@ -83,6 +83,7 @@ nav .btn{min-height:44px;padding:0 16px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
 .demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);border-radius:18px;overflow:hidden;text-decoration:none;border:1px solid var(--line);background:var(--bg);transition:transform .15s}
 .demo:hover{transform:translateY(-3px)}
+.demo:last-child:nth-child(odd){grid-column:1/-1}
 .demo .sw{min-height:180px;display:grid;place-items:center;font-weight:700;font-size:22px;padding:16px;text-align:center}
 .demo .tx{padding:20px}
 .demo h3{font-size:22px;margin-bottom:6px}
@@ -160,7 +161,8 @@ const D=[
 ["barber","Barber Ostrze","Klasyczny barber. Cennik z czasem usług, godziny z informacją „teraz otwarte” i rezerwacja wizyty.","#14213d","#ffffff","Barber"],
 ["piekarnia","Piekarnia Pod Kłosem","Rzemieślnicza piekarnia. Oferta dnia i zamówienia na jutro z licznikiem sumy.","#f6c945","#3b2416","Piekarnia"],
 ["fizjoterapia","Fizjoterapia Ruch","Gabinet fizjoterapii. Wybór problemu z opisem terapii, przebieg pierwszej wizyty i rezerwacja.","#0e5e6f","#ffffff","Fizjoterapia"],
-["warsztat","Auto Serwis Tłok","Warsztat samochodowy. Kalkulator orientacyjnej ceny naprawy i zgłoszenie auta online.","#1546a0","#ffffff","Warsztat"]];
+["warsztat","Auto Serwis Tłok","Warsztat samochodowy. Kalkulator orientacyjnej ceny naprawy i zgłoszenie auta online.","#1546a0","#ffffff","Warsztat"],
+["restauracja","Trattoria Oliwka","Włoska restauracja. Menu z kategoriami i oznaczeniami dań, rezerwacja stolika z liczbą osób.","#5a1428","#f2a541","Restauracja"]];
 document.getElementById('grid').innerHTML=D.map(d=>`<a class="demo" href="${d[0]}/"><div class="sw" style="background:${d[3]};color:${d[4]}">${d[5]}</div><div class="tx"><h3>${d[1]}</h3><p>${d[2]}</p><u>Otwórz stronę →</u></div></a>`).join('');
 const c=document.getElementById('copy');
 c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('mail').textContent);c.textContent='Skopiowano'}catch(e){c.textContent='Zaznacz i skopiuj adres powyżej'}});
